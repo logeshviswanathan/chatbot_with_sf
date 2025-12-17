@@ -1,0 +1,9 @@
+
+langchain-community
+langchain-experimental
+langchain-openai
+pandas
+snowflake
+sqlalchemy
+dotenv
+streamlit
