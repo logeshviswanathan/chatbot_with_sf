@@ -3,7 +3,8 @@ langchain-community
 langchain-experimental
 langchain-openai
 pandas
-snowflake
-sqlalchemy
 dotenv
 streamlit
+sqlalchemy>=2.0.0 
+snowflake-connector-python 
+snowflake-sqlalchemy
